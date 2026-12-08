@@ -73,7 +73,7 @@ Focus: Frequency counting, space-time tradeoffs, multi-pointer traversal.
             non-alphanumeric characters, false otherwise.
     Constraint: Solve using two pointers moving inwards.
 
-[ ] 12. Majority Element
+[x] 12. Majority Element
     Input: Array of size N
     Output: The element that appears more than floor(N / 2) times
     Task:
