@@ -67,7 +67,7 @@ Focus: Frequency counting, space-time tradeoffs, multi-pointer traversal.
     Output: In-place array with all 0s shifted to the end ([1, 3, 12, 0, 0])
     Constraint: Maintain relative order of non-zero elements; O(1) extra space.
 
-[ ] 11. Valid Palindrome (String)
+[X] 11. Valid Palindrome (String)
     Input: String s (e.g., "A man, a plan, a canal: Panama")
     Output: true if palindrome after converting to lowercase and stripping 
             non-alphanumeric characters, false otherwise.
